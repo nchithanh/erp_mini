@@ -17,7 +17,7 @@ Vite + React + TypeScript. UI đọc state qua `useDemo()` và chỉ ghi qua `re
 
 ## Deploy
 
-Repo GitHub: `nchithanh/erp_mini`. Workflow `.github/workflows/deploy-pages.yml` chạy `GITHUB_PAGES=true npm run build:pages` rồi deploy artifact `dist/` lên GitHub Pages (`base` `/erp_mini/`).
+Repo GitHub: `nchithanh/erp_mini`. Workflow `.github/workflows/deploy-pages.yml` chạy `npm run build:pages` rồi deploy artifact `dist/` lên GitHub Pages. Domain custom `erp-mini.dolphin-software.io.vn` nên Vite `base` = `/`.
 
 `repo` là object đồng bộ: `customers`, `leads`, `tasks`, `surveys`, `quotations`, `orders`, `payments`, `products`, `stock`, `shipping`, `employees`, `settings`, `session`.
 

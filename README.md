@@ -21,11 +21,12 @@ Folder này được gitignore khỏi repo marketing `eco`. Repo riêng: [nchith
 
 GitHub Actions build + deploy Pages khi push `main`.
 
-- URL: https://nchithanh.github.io/erp_mini/
-- Settings → Pages → Source: **GitHub Actions**
+- URL: https://erp-mini.dolphin-software.io.vn/
+- `base` Vite = `/` (domain custom root, không dùng path `/erp_mini/`)
+- Settings → Pages → Source: **GitHub Actions** + Custom domain
 
 ```bash
-GITHUB_PAGES=true npm run build:pages
+npm run build:pages
 ```
 
 ## Tài khoản demo

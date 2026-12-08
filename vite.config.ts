@@ -3,10 +3,9 @@ import react from '@vitejs/plugin-react'
 import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vite'
 
-const pages = process.env.GITHUB_PAGES === 'true'
-
+// Custom domain (erp-mini.dolphin-software.io.vn) serves at site root — not /erp_mini/.
 export default defineConfig({
-  base: pages ? '/erp_mini/' : '/',
+  base: '/',
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },
